@@ -58,6 +58,12 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-with-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Create RESTful APIs with routes, Pydantic validation, JSON responses, and FastAPI documentation.",
+      "path": "assignments/building-rest-apis-with-fastapi"
     }
   ]
 }
